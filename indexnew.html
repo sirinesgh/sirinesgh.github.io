@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirine Sghaier — Finance · Market Research · Humanitarian Affairs</title>
+<meta name="description" content="Sirine Sghaier, double-degree Master's student in Finance at NEOMA Business School and National Taipei University. Experience in market research, data analysis and humanitarian logistics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1F2226;
+    --body: #4A4F55;
+    --muted: #7A8087;
+    --line: #E4E4E1;
+    --soft: #F5F5F3;
+    --white: #FFFFFF;
+    --accent: #3D4A5C;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Inter", "Segoe UI", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--sans); font-size: 17px; line-height: 1.65; color: var(--body); background: var(--white); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-family: var(--serif); font-weight: 600; font-size: 20px; color: var(--ink); text-decoration: none; }
+  .links { display: flex; gap: 26px; }
+  .links a { text-decoration: none; font-size: 15px; font-weight: 500; color: var(--body); }
+  .links a:hover { color: var(--ink); }
+
+  /* hero */
+  .hero { padding: 88px 0 80px; background: var(--soft); border-bottom: 1px solid var(--line); }
+  .hero .wrap { display: grid; grid-template-columns: 1.35fr 1fr; gap: 64px; align-items: center; }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: 64px; line-height: 1.02; letter-spacing: -.02em; color: var(--ink); margin: 0 0 22px; }
+  .lead { font-size: 19px; line-height: 1.6; margin: 0 0 30px; max-width: 34em; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none; border: 1px solid var(--ink); }
+  .btn.primary { background: var(--ink); color: var(--white); }
+  .btn.ghost { color: var(--ink); background: transparent; }
+  .btn:hover { opacity: .85; }
+  .meta { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 30px; font-size: 14px; color: var(--muted); }
+  .portrait { justify-self: end; width: 100%; max-width: 360px; aspect-ratio: 1; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 60px -24px rgba(31,34,38,.35); }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* sections */
+  section { padding: 84px 0; border-bottom: 1px solid var(--line); }
+  .head { display: grid; grid-template-columns: 240px 1fr; gap: 48px; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 34px; line-height: 1.15; color: var(--ink); margin: 0; }
+  .head .label { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 0; line-height: 1.35; }
+  p { margin: 0 0 14px; }
+
+  /* research */
+  .thesis { background: var(--soft); border: 1px solid var(--line); border-radius: 20px; padding: 34px 36px; }
+  .thesis .title { font-family: var(--serif); font-size: 26px; line-height: 1.3; color: var(--ink); margin: 6px 0 16px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .tags li { font-size: 13px; font-weight: 600; color: var(--accent); background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+  .stat { border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+  .stat b { display: block; font-family: var(--serif); font-size: 30px; color: var(--ink); line-height: 1.1; margin-bottom: 4px; }
+  .stat span { font-size: 14px; color: var(--muted); }
+  .course { font-size: 14px; color: var(--muted); margin-top: 18px; }
+
+  /* timeline */
+  .item { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+  .item:first-child { border-top: 0; padding-top: 0; }
+  .org { font-size: 15px; color: var(--accent); font-weight: 500; margin-top: 2px; }
+  .when { text-align: right; font-size: 14px; color: var(--muted); white-space: nowrap; }
+  .item ul { grid-column: 1 / -1; margin: 8px 0 0; padding-left: 18px; }
+  .item li { margin-bottom: 6px; }
+  .item li strong { color: var(--ink); font-weight: 600; }
+  .item .desc { grid-column: 1 / -1; margin: 6px 0 0; }
+
+  /* skills */
+  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .skill { border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+  .skill h3 { font-size: 16px; margin-bottom: 8px; }
+  .skill p { margin: 0; font-size: 16px; }
+
+  /* contact */
+  .contact { background: var(--ink); color: #D9DBDE; border-bottom: 0; }
+  .contact h2 { color: var(--white); }
+  .contact .label { color: #9AA0A7; }
+  .contact .btn.primary { background: var(--white); color: var(--ink); border-color: var(--white); }
+  footer { background: var(--ink); color: #9AA0A7; font-size: 14px; padding: 0 0 36px; }
+
+  @media (max-width: 820px) {
+    .hero { padding: 56px 0; }
+    .hero .wrap, .head { grid-template-columns: 1fr; gap: 32px; }
+    .portrait { justify-self: start; max-width: 260px; order: -1; }
+    h1 { font-size: 46px; }
+    .links { display: none; }
+    .stats, .skills { grid-template-columns: 1fr; }
+    .item { grid-template-columns: 1fr; }
+    .when { text-align: left; }
+    section { padding: 60px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Sirine Sghaier</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Double-degree Master’s in Finance · NEOMA × NTPU</p>
+      <h1>Sirine Sghaier</h1>
+      <p class="lead">Master’s student in Finance at NEOMA Business School and National Taipei University, with experience in market research, data analysis and humanitarian logistics across Europe, North America and Asia.</p>
+      <div class="actions">
+        <a class="btn primary" href="#research">View my research</a>
+        <a class="btn ghost" href="mailto:sirinesghaier2003pro@gmail.com">Get in touch</a>
+      </div>
+      <div class="meta">
+        <span>Taipei, Taiwan · Paris, France</span>
+        <span>French · English · German · Arabic · Spanish</span>
+      </div>
+    </div>
+    <div class="portrait"><img src="profile.jpg" alt="Portrait of Sirine Sghaier"></div>
+  </div>
+</header>
+
+<main>
+  <section id="research">
+    <div class="wrap head">
+      <div>
+        <p class="label">Research</p>
+        <h2>Master’s thesis</h2>
+      </div>
+      <div>
+        <div class="thesis">
+          <p class="label" style="margin:0">Thesis proposal · 2026</p>
+          <p class="title">Consequences of the 2024 U.S. Election for Global Humanitarian Action: Evidence from the USAID Shut Down</p>
+          <p>In 2025 the United States paused its foreign aid and cancelled most USAID programs. My thesis measures what these cuts changed for humanitarian funding and for the people who depend on it, by comparing countries that relied heavily on USAID with those that relied on it less, before and after the cuts (difference-in-differences).</p>
+          <ul class="tags">
+            <li>USAID</li><li>Foreign Aid Cuts</li><li>Humanitarian Funding Gap</li><li>Donor Substitution</li><li>SDGs 2 · 3 · 17</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>−56.9%</b><span>U.S. official development aid, 2025 vs. 2024 (OECD)</span></div>
+          <div class="stat"><b>83%</b><span>of USAID programs cancelled in March 2025</span></div>
+          <div class="stat"><b>−23.1%</b><span>record drop in global aid in 2025 (OECD)</span></div>
+        </div>
+        <p class="course">Presented in <em>Sustainability and ESG Data Analytics</em> (Fall 2026), instructor Min-Yuh Day, Ph.D., National Taipei University.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap head">
+      <div>
+        <p class="label">Career</p>
+        <h2>Work experience</h2>
+      </div>
+      <div>
+        <div class="item">
+          <div><h3>Junior Economic &amp; Trade Project Officer (Agriculture &amp; Agrifood)</h3><div class="org">Business France · French Consulate General in Chicago</div></div>
+          <div class="when">03.2026 – 08.2026<br>Chicago, USA</div>
+          <ul>
+            <li><strong>Agrifood sector research:</strong> monitored North American agricultural and agrifood trends, contributing to market studies and sector-specific reports.</li>
+            <li><strong>Data analysis &amp; reporting:</strong> conducted market research and developed tailored recommendations to support French companies exploring the North American market.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div><h3>Logistics Control Intern</h3><div class="org">ACTED</div></div>
+          <div class="when">09.2025 – 03.2026<br>Paris, France</div>
+          <ul>
+            <li><strong>International logistics coordination:</strong> supported operations across 12 countries with teams on 4 continents; monitored multi-million USD humanitarian projects funded by major donors (UN, USAID), ensuring compliance in procurement and tender processes.</li>
+            <li><strong>Analysis &amp; process optimization:</strong> conducted monthly logistics performance reviews (stock, procurement, fleet, security), supported grants teams (audits, compliance) and contributed to process digitalization.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div><h3>Operations Team Member</h3><div class="org">CRIT France</div></div>
+          <div class="when">06.2025 – 12.2025<br>Paris, France</div>
+          <ul>
+            <li><strong>Event operations management:</strong> set up, organized and dismantled 20+ event spaces in line with technical requirements, supporting on-site teams (crowd flow, equipment, safety).</li>
+            <li><strong>Guest experience:</strong> assisted and directed 50,000+ attendees per event.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div><h3>Market Research Analyst Intern</h3><div class="org">GREEN Conseil</div></div>
+          <div class="when">04.2024 – 08.2024<br>Paris, France</div>
+          <ul>
+            <li><strong>Strategic project management:</strong> led the deployment of a contract management tool, delivered within 4 months with 100% adherence to deadlines.</li>
+            <li><strong>Analysis &amp; recommendations:</strong> conducted a comprehensive market study, carried out 30 expert interviews and analyzed 1,000+ data points, resulting in recommendations integrated into the strategic plan.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div><h3>Operations Team Member</h3><div class="org">Paris 2024 Olympic and Paralympic Games</div></div>
+          <div class="when">06.2024 – 08.2024<br>Paris, France</div>
+          <ul>
+            <li><strong>Accreditation &amp; access control:</strong> managed accreditation flows for 165,000+ participants, issuing and verifying badges daily under strict security protocols.</li>
+            <li><strong>Operations improvement:</strong> streamlined onboarding and reception processes with multiple operational teams.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap head">
+      <div>
+        <p class="label">Academic path</p>
+        <h2>Education</h2>
+      </div>
+      <div>
+        <div class="item">
+          <div><h3>Master of Business Administration in Finance</h3><div class="org">National Taipei University</div></div>
+          <div class="when">09.2026 – Present<br>Taipei, Taiwan</div>
+          <p class="desc">Financial analysis, strategy, operations, accounting and investment decisions.</p>
+        </div>
+        <div class="item">
+          <div><h3>Master in Management</h3><div class="org">NEOMA Business School</div></div>
+          <div class="when">09.2024 – Present<br>Rouen, France</div>
+          <p class="desc">Finance &amp; economics, management &amp; strategy, quantitative skills.</p>
+        </div>
+        <div class="item">
+          <div><h3>Exchange Semester</h3><div class="org">Lund University School of Economics and Management</div></div>
+          <div class="when">01.2025 – 06.2025<br>Lund, Sweden</div>
+          <p class="desc">Leadership management, brands and branding, finance.</p>
+        </div>
+        <div class="item">
+          <div><h3>Preparatory School</h3><div class="org">Lycée Montaigne</div></div>
+          <div class="when">09.2021 – 06.2023<br>Paris, France</div>
+          <p class="desc">History, geography, geopolitics, English, German, general culture, philosophy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteer">
+    <div class="wrap head">
+      <div>
+        <p class="label">Engagement</p>
+        <h2>Volunteer &amp; leadership</h2>
+      </div>
+      <div>
+        <div class="item">
+          <div><h3>Head of Costume Department</h3><div class="org">Musical Production · COMU-Rouen</div></div>
+          <div class="when">12.2023 – 12.2024<br>Rouen, France</div>
+          <p class="desc">Led the artistic and logistical coordination of a collaborative cultural project, managing teams, budgets and tight deadlines.</p>
+        </div>
+        <div class="item">
+          <div><h3>Vice President &amp; Secretary</h3><div class="org">African Culture Promotion Association · Afric’Amani</div></div>
+          <div class="when">10.2023 – 12.2024<br>Rouen, France</div>
+          <p class="desc">Coordinated a team of 30 members to organize five events with multiple partners.</p>
+        </div>
+        <div class="item">
+          <div><h3>Participant</h3><div class="org">Model United Nations Seminar · NEOMA Business School</div></div>
+          <div class="when">10.2024<br>Rouen, France</div>
+          <p class="desc">Drafted and defended strategic resolutions in a diplomatic negotiation simulation, monitoring countries’ positions.</p>
+        </div>
+        <div class="item">
+          <div><h3>Photographer</h3><div class="org">Photography Association · FBEYE</div></div>
+          <div class="when">10.2023 – 01.2025<br>Rouen, France</div>
+          <p class="desc">Created visual content and documented events.</p>
+        </div>
+        <div class="item">
+          <div><h3>Volunteer</h3><div class="org">French Red Cross</div></div>
+          <div class="when">09.2021 – 09.2022<br>Paris, France</div>
+          <p class="desc">Provided humanitarian support and assisted vulnerable populations during emergency response operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap head">
+      <div>
+        <p class="label">Toolkit</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill"><h3>Languages</h3><p>French (native), English (C1), German (A2), Arabic (spoken), Spanish (basic)</p></div>
+        <div class="skill"><h3>Analysis &amp; business</h3><p>Data analysis and consolidation, quantitative and qualitative research, market research and sector monitoring, reporting and synthesis</p></div>
+        <div class="skill"><h3>Tools</h3><p>Microsoft Office (Excel, Word, PowerPoint), Google Workspace, Canva, Adobe, Salesforce, ZoomInfo, Euromonitor, Copilot</p></div>
+        <div class="skill"><h3>Project &amp; client support</h3><p>Prospecting, coordination, event preparation, deliverables (notes, briefs, reports)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap head">
+      <div>
+        <p class="label">Contact</p>
+        <h2>Let’s talk</h2>
+      </div>
+      <div>
+        <p>Open to opportunities in finance, market research and international development.</p>
+        <div class="actions" style="margin-top:22px">
+          <a class="btn primary" href="mailto:sirinesghaier2003pro@gmail.com">sirinesghaier2003pro@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Sirine Sghaier</div>
+</footer>
+
+</body>
+</html>
